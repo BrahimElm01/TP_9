@@ -1,0 +1,10 @@
+body {
+  background-color: #0f172a; 
+  color: #fff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+.navbar-dark.bg-dark {
+  background-color: #266a75 !important;
+}

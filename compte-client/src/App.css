@@ -1,0 +1,20 @@
+.card-dark {
+  background-color: #266a75;
+  border: 1px solid #334155;
+  color: #fff;
+}
+
+.table-dark-custom thead {
+  background-color: #1e293b;
+  color: #fff;
+}
+
+.table-dark-custom tbody tr {
+  background-color: #0f172a;
+  color: #fff;
+  border-color: #334155;
+}
+.text-center {
+color: #e20a0a;
+
+}
